@@ -1,0 +1,13 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet",
+    "SUPABASE_URL": "https://<seu-projeto>.supabase.co",
+    "SUPABASE_SERVICE_KEY": "<SERVICE_ROLE_KEY>",
+    "SUPABASE_BUCKET": "attachments",
+    "ConnectionStrings__Postgres": "Host=<host>;Port=5432;Database=<db>;Username=<user>;Password=<pwd>",
+    "REQUEST_ID": "<ID_RETornado_NO_CREATE>",
+    "CONTENT_BASE64": "Y29udGUudWRlbHRhbWVudGU="
+  }
+}
